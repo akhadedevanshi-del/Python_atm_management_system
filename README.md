@@ -4,7 +4,7 @@
 ## Description
 This is a simple ATM Management System developed using Python. It allows users to perform basic banking operations through a menu-driven interface. The system uses PIN authentication to provide basic access control.
 
-## 🛠️ Features
+## ✨Features
 - **PIN Authentication:** Login using a predefined PIN.
 - **Deposit:** Add money to the account balance.
 - **Withdraw:** Withdraw money if sufficient balance is available.
@@ -14,7 +14,7 @@ This is a simple ATM Management System developed using Python. It allows users t
 - **Input Validation:** Handles invalid numeric inputs.
 - **File Handling:** Creates a text file to store the initial account balance.
 
-## Technologies Used
+## 🛠️ Technologies Used
 - Python 3
 - Functions
 - While Loops
